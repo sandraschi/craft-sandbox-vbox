@@ -1,1 +1,5 @@
 /target
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
